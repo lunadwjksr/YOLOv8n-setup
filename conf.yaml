@@ -1,0 +1,8 @@
+path: DATASET
+train: path/to/train-images/folder
+val: path/to/validation-images/folder
+
+names:
+#number = the number of objects detected
+#label-of-object = the name of the object(s) detected
+  [number]: label-of-object

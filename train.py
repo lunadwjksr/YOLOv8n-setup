@@ -7,7 +7,7 @@ model = YOLO("yolov8n.pt")
 model.train(
     data = "conf.yaml", 
     epochs=100,          
-    imgsz=640,          # HIGHER resolution helps find tiny distant fires
+    imgsz=640,         
     batch=-16,             
     mosaic=1.0,          
     mixup=0.2,           
